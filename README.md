@@ -28,5 +28,5 @@ A simple, lightweight task management application built with PHP and vanilla CSS
 
 1. **Clone or download** the repository:
 ```bash
-git clone https://github.com/yourusername/php-todo-app.git
+git clone https://github.com/Salah-ace/Todo-List-app-using-PHP.git
 cd php-todo-app
