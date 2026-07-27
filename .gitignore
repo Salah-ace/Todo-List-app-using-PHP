@@ -1,0 +1,75 @@
+# PHP
+*.log
+*.sql
+*.sqlite
+*.cache
+*.lock
+*.json
+*.xml
+composer.lock
+composer.phar
+vendor/
+.env
+.env.*
+.phpunit.result.cache
+.phpcs-cache
+.php-cs-fixer.cache
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.wpilib/
+.creator/
+*.user
+*.user.*
+*.orig
+*.bak
+*.tmp
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+._*
+
+# Server specific
+.htaccess
+.htpasswd
+*.pid
+*.sock
+*.socket
+*.pem
+*.key
+*.crt
+
+# Session files (if using file-based sessions)
+sessions/
+tmp/
+temp/
+
+# Error logs
+error_log
+access_log
+nginx_error.log
+apache_error.log
+
+# Backup files
+*.backup
+*.old
+*.orig
+*.rej
+
+# Project specific
+*.sqlite
+*.db
+.DS_Store
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
